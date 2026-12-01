@@ -1,0 +1,55 @@
+{
+  "variant_id": "V017",
+  "questions": [
+    {
+      "question_id": "Q012",
+      "category": "semantic",
+      "question": "Как заполнить пропуски в числовом признаке медианой значений, вычисленной по обучающим данным?"
+    },
+    {
+      "question_id": "Q015",
+      "category": "semantic",
+      "question": "Как подобрать гиперпараметры, проверяя все комбинации значений из заданной сетки?"
+    },
+    {
+      "question_id": "Q003",
+      "category": "exact",
+      "question": "Какое значение handle_unknown в OneHotEncoder позволяет кодировать неизвестные категории нулями?"
+    },
+    {
+      "question_id": "Q044",
+      "category": "partially_answerable",
+      "question": "Может ли GridSearchCV автоматически переобучить лучшую модель на всех переданных данных и какой F1 она получит на моём закрытом тестовом наборе?"
+    },
+    {
+      "question_id": "Q009",
+      "category": "exact",
+      "question": "Каково значение по умолчанию параметра shuffle в StratifiedKFold?"
+    },
+    {
+      "question_id": "Q033",
+      "category": "unanswerable",
+      "question": "Какое значение max_depth оказалось оптимальным для DecisionTreeClassifier на закрытом датасете банковских транзакций «Bank-Private-2026»?"
+    },
+    {
+      "question_id": "Q042",
+      "category": "partially_answerable",
+      "question": "Можно ли ограничить значения новых наблюдений заданным диапазоном с помощью MinMaxScaler и насколько это улучшит accuracy конкретного классификатора?"
+    },
+    {
+      "question_id": "Q023",
+      "category": "multi_evidence",
+      "question": "Как совместить заполнение пропусков и стандартизацию числовых признаков, не допустив утечки информации при кросс-валидации?"
+    },
+    {
+      "question_id": "Q024",
+      "category": "multi_evidence",
+      "question": "Как обрабатывать числовые и категориальные столбцы разными преобразованиями и затем обучать общий классификатор?"
+    },
+    {
+      "question_id": "Q038",
+      "category": "unanswerable",
+      "question": "Можно ли из описания Pipeline вычислить, насколько повысится F1-score конкретного классификатора после добавления стандартизации?"
+    }
+  ]
+}

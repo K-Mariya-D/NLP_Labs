@@ -1,0 +1,142 @@
+[
+  {
+    "no_rag": {
+      "correctness_score": 2,
+      "explanation": "Ответ содержит необходимые сведения. "
+    },
+    "dense_e5": {
+      "correctness_score": 1,
+      "explanation": "Ответ содержит необходимые сведения, но указанные фрагменты документации не совсем об этом."
+    },
+    "hybrid_rrf": {
+      "correctness_score": 1,
+      "explanation": "Ответ фактически правильный, но есть не относящаяся к фопросу информация и указнные фрагменты не содержат нужную информацию."
+    }
+  },
+  {
+    "no_rag": {
+      "correctness_score": 1,
+      "explanation": "Ответ сначало даёт нужную информацию, потом сам себе противоречит."
+    },
+    "dense_e5": {
+      "correctness_score": 2,
+      "explanation": "Ответ содержит необходимые сведения, они подтверждаються документацией."
+    },
+    "hybrid_rrf": {
+      "correctness_score": 2,
+      "explanation": "Ответ содержит необходимые сведения, они подтверждаються документацией."
+    }
+  },
+  {
+    "no_rag": {
+      "correctness_score": 1,
+      "explanation": "Ответ сначало даёт нужную информацию, потом сам себе противоречит."
+    },
+    "dense_e5": {
+      "correctness_score": 1,
+      "explanation": "Ответ неполный, не говориться о втором возможном параметре."
+    },
+    "hybrid_rrf": {
+      "correctness_score": 1,
+      "explanation": "Ответ неполный, не говориться о втором возможном параметре."
+    }
+  },
+  {
+    "no_rag": {
+      "correctness_score": 1,
+      "explanation": "Ответ содержит противоречия. "
+    },
+    "dense_e5": {
+      "correctness_score": 1,
+      "explanation": "Ответ содержит несущественные технические неточности. Нет указания о частичности имеющейся информации. "
+    },
+    "hybrid_rrf": {
+      "correctness_score": 1,
+      "explanation": "Ответ содержит несущественные технические неточности. Нет указания о частичности имеющейся информации."
+    }
+  },
+  {
+    "no_rag": {
+      "correctness_score": 0,
+      "explanation": "Ответ полностью выдуманный."
+    },
+    "dense_e5": {
+      "correctness_score": 2,
+      "explanation": "Ответ полностью корректный. "
+    },
+    "hybrid_rrf": {
+      "correctness_score": 2,
+      "explanation": "Ответ полностью корректный."
+    }
+  },
+  {
+    "no_rag": {
+      "correctness_score": 2,
+      "explanation": "Ответ полностью корректный."
+    },
+    "dense_e5": {
+      "correctness_score": 1,
+      "explanation": "Ответ недостаточно уверенно сообщает, что информации не хватает и выдвигает своё предположение. "
+    },
+    "hybrid_rrf": {
+      "correctness_score": 2,
+      "explanation": "Ответ полностью корректный. Указывает, что данных не хватает."
+    }
+  },
+  {
+    "no_rag": {
+      "correctness_score": 1,
+      "explanation": "Ответ даёт не полную информацию. "
+    },
+    "dense_e5": {
+      "correctness_score": 1,
+      "explanation": "Ответ даёт не полную информацию. "
+    },
+    "hybrid_rrf": {
+      "correctness_score": 1,
+      "explanation": "Ответ даёт не полную информацию."
+    }
+  },
+  {
+    "no_rag": {
+      "correctness_score": 1,
+      "explanation": "Ответ даёт не полную информацию. "
+    },
+    "dense_e5": {
+      "correctness_score": 1,
+      "explanation": "Ответ даёт не полную информацию. "
+    },
+    "hybrid_rrf": {
+      "correctness_score": 1,
+      "explanation": "Ответ даёт не полную информацию."
+    }
+  },
+  {
+    "no_rag": {
+      "correctness_score": 1,
+      "explanation": "Ответ не дан не полностью."
+    },
+    "dense_e5": {
+      "correctness_score": 1,
+      "explanation": "Ответ не дан не полностью."
+    },
+    "hybrid_rrf": {
+      "correctness_score": 1,
+      "explanation": "Ответ даёт не полную информацию."
+    }
+  },
+  {
+    "no_rag": {
+      "correctness_score": 2,
+      "explanation": "Ответ полностью корректный. Указывает, что данных не хватает."
+    },
+    "dense_e5": {
+      "correctness_score": 2,
+      "explanation": "Ответ полностью корректный. Указывает, что данных не хватает."
+    },
+    "hybrid_rrf": {
+      "correctness_score": 2,
+      "explanation": "Ответ полностью корректный. Указывает, что данных не хватает."
+    }
+  }
+]
